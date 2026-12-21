@@ -1,7 +1,5 @@
 <h1 align="center">Hi 👋, I'm shibbir shibbir</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shibbirshabab" alt="shibbirshabab" /></a> </p>
-
 - 🔭 I’m currently working on **kahaf.co**
 
 - 👯 I’m looking to collaborate on **Web design**
